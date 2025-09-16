@@ -1,0 +1,13 @@
+fastapi             # Main API framework (similar to Express.js)
+uvicorn             # ASGI server to run FastAPI apps
+pymongo             # MongoDB client for Python
+python-dotenv       # Loads environment variables from .env
+passlib[bcrypt]     # For securely hashing passwords
+python-jose         # For JWT creation/validation
+python-jose[cryptography] 
+passlib[bcrypt] 
+python-multipart    # Auth & Security
+pydantic[email]     # Validation
+fastapi-mail        # Email (for forgot/reset password)
+
+# To install all the requriements mentioned in the requirements.txt file = pip install -r requirements.txt

@@ -1,0 +1,8 @@
+python-dotenv
+requests
+pymongo
+subprocess32; sys_platform == 'linux2'
+
+# pip3 install -r requirements.txt
+# python3 monitor.py
+# npm install -g newman
